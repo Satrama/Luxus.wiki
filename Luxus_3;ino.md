@@ -1,0 +1,1 @@
+Nouvelle version du code pour arduino en cours de travail. Il est question d'y ajouter la capacité de réagir à des contacteurs placés à l'avant (moustaches) qui lui permettrons d'éviter de se cogner dans des obstacles.
